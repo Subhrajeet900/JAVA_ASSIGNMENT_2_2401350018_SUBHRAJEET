@@ -1,8 +1,13 @@
+// NAME - SUBHRAJEET DASH
+//ROLL NO - 2401350018
+// COURSE - BTECH CSE (FULL STACK)
+// SUBJCET - JAVA PROGRAMMING
+//.....................................................................................................................
 // File: CalculatorApp.java   (subhrajeet , 2401350018)
 
 import java.util.Scanner;
 
-// Calculator class demonstrating Method Overloading
+// Calculator class demonstrating Method Overloading    (subhrajeet , 2401350018)
 class Calculator {
 
     // Overloaded add methods    (subhrajeet , 2401350018)
